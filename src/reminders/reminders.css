@@ -1,0 +1,44 @@
+.rm-page{max-width:680px;margin:0 auto;display:flex;flex-direction:column;gap:14px;line-height:1.7;word-break:keep-all}
+.rm-page>.return-link{align-self:flex-start;margin:0}
+.rm-page h1{font-size:30px;line-height:1.35;letter-spacing:-1.3px}
+.rm-lead{font-size:17px;color:var(--color-muted)}
+.rm-warn,.rm-state{display:flex;align-items:center;gap:9px;border-radius:12px;padding:12px 15px;font-size:16px}
+.rm-warn{background:#fdf3e8;color:#8a5a2b}.rm-state{background:#e8f4ec;color:#2f6e55;font-weight:700}
+.rm-card,.rm-trial{background:var(--color-surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:20px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:12px}
+.rm-card h2,.rm-trial h2{font-size:20px}
+.rm-overline{font-size:14px;color:var(--color-muted)}
+.rm-hint,.rm-trial-hint,.rm-trial-desc{font-size:14px;color:var(--color-muted)}
+.rm-error{font-size:15px;color:#a84e4e}.rm-error button{text-decoration:underline;padding:6px}
+.rm-rx-list{display:grid;gap:9px}
+.rm-rx{display:flex;align-items:center;justify-content:space-between;gap:12px;text-align:left;padding:14px 16px;
+  border:2px solid var(--line);border-radius:13px;min-height:64px}
+.rm-rx strong{display:block;font-size:18px}.rm-rx small{font-size:14px;color:var(--color-muted)}
+.rm-rx[aria-pressed=true]{border-color:var(--color-primary);background:var(--lavender)}
+.rm-time{font-size:24px;padding:11px 14px;border:1px solid #dcd9e4;border-radius:11px;width:100%;background:#fff}
+.rm-primary,.rm-secondary{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:52px;
+  padding:11px 20px;border-radius:11px;font-size:17px;font-weight:700}
+.rm-primary{background:var(--color-primary);color:#fff}.rm-secondary{background:#f6f3fa;color:#65557a;border:1px solid #e1d9ea}
+.rm-choices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
+.rm-choice{display:flex;flex-direction:column;align-items:center;gap:7px;padding:16px 6px;border-radius:13px;
+  border:2px solid var(--line);font-size:17px;font-weight:700}
+.rm-choice.is-taken{background:#edf7f1;color:#2f6e55}.rm-choice.is-missed{background:#fdf1ea;color:#9a5535}
+.rm-choice.is-uncertain{background:#f3f0fa;color:#65557a}.rm-choice[aria-pressed=true]{border-color:currentColor;opacity:1}
+.rm-saved{display:flex;align-items:center;gap:9px;font-size:19px;font-weight:700;color:#2f6e55}
+.rm-answer{margin:0 auto 16px;max-width:680px;width:100%}
+.rm-banner{display:flex;flex-wrap:wrap;align-items:center;gap:12px;max-width:680px;margin:0 auto 16px;width:100%;
+  background:#fcf8ee;border:2px solid #e2cd9d;border-radius:var(--radius);padding:16px 18px;color:#57432c}
+.rm-banner strong{font-size:19px;flex:1;min-width:190px}.rm-banner>div{display:flex;gap:8px;flex-wrap:wrap}
+.rm-banner .rm-error{width:100%}.rm-banner-icon{display:grid}
+.rm-trial-head{display:flex;align-items:center;gap:12px}.rm-trial-head>div{flex:1}.rm-trial-head p{font-size:14px;color:var(--color-muted)}
+.rm-trial-icon{display:grid;place-items:center;width:42px;height:42px;border-radius:12px;background:var(--lavender);color:var(--color-primary)}
+.rm-trial-badge{font-size:12px;background:var(--lavender);color:var(--color-primary);border-radius:6px;padding:3px 9px}
+.rm-lock{background:#2f2b3d;color:#fff;border-radius:14px;padding:14px 16px}
+.rm-lock-top{display:flex;justify-content:space-between;font-size:13px;opacity:.8}.rm-lock-app{display:flex;align-items:center;gap:6px}
+.rm-lock-title{font-size:18px;font-weight:700;margin-top:7px}.rm-lock-meta{font-size:13px;opacity:.7}
+.rm-trial-start,.rm-trial-open{display:flex;flex-direction:column;gap:10px}
+.rm-trial-target{font-size:16px;font-weight:700}.rm-trial-target span{display:block;font-size:13px;font-weight:400;color:var(--color-muted)}
+.rm-trial-done{display:flex;gap:10px;background:#edf7f1;border-radius:12px;padding:13px 15px;color:#2f6e55}.rm-trial-done p{font-size:14px}
+.rm-trial-actions{display:flex;justify-content:flex-end}
+@media(max-width:520px){.rm-choices{grid-template-columns:1fr}.rm-choice{flex-direction:row;justify-content:center}
+  .rm-page h1{font-size:26px}}

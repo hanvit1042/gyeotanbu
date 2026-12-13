@@ -1,0 +1,50 @@
+import type { CSSProperties } from 'react'
+const paths:Record<string,React.ReactNode>={
+  home:<><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/></>,
+  heart:<path d="M20.9 4.7c-2.4-2.4-6.3-1.7-8.9 1.5C9.4 3 5.5 2.3 3.1 4.7c-3.2 3.3-1 7.8 1.6 10.4L12 22l7.3-6.9c2.6-2.6 4.8-7.1 1.6-10.4Z"/>,
+  pill:<><path d="M20.1 3.9a5.7 5.7 0 0 1 0 8.1l-8.1 8.1a5.73 5.73 0 0 1-8.1-8.1L12 3.9a5.7 5.7 0 0 1 8.1 0Z"/><path d="m8 8 8 8"/></>,
+  calendar:<><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v5m10-5v5M3 11h18m-13 4h2m4 0h2"/></>,
+  activity:<><path d="M2 12h5l3-8 4 16 3-8h5"/></>,
+  chart:<><path d="M3 3v18h18M6 14l4-5 4 3 6-7"/></>,
+  check:<path d="m5 12 4.5 4.5L19 7"/>,plus:<path d="M12 5v14M5 12h14"/>,
+  arrow:<path d="M4 12h15m-6-6 6 6-6 6"/>,chevron:<path d="m9 5 7 7-7 7"/>,
+  down:<path d="m6 9 6 6 6-6"/>,clock:<><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></>,
+  user:<><circle cx="12" cy="8" r="4"/><path d="M4 21v-2a8 6 0 0 1 16 0v2"/></>,
+  users:<><circle cx="9" cy="8" r="3.5"/><path d="M2 20c0-8 14-8 14 0m0-16a4 4 0 0 1 0 8m2 3c3 .5 4 2 4 5"/></>,
+  settings:<><path d="m9 3 1-1h4l1 3 3 1 3 1v4l-2 2v3l-1 3-3-1-2 3H9l-1-3-3-1-2-2 1-3-1-3 2-3 3 .3Z"/><circle cx="12" cy="12" r="3"/></>,
+  phone:<path d="m5 3 3-1 3 6-3 2a17 17 0 0 0 6 6l2-3 6 3-1 4c-2 6-22-5-18-15z"/>,
+  edit:<><path d="m15 4 5 5-11 11-6 1 1-6zM14 6l5 5"/></>,
+  trash:<><path d="M3 6h18M9 6V3h6v3M6 6l1 15h10l1-15M10 10v7m4-7v7"/></>,
+  close:<path d="m6 6 12 12M6 18 18 6"/>,bell:<><path d="M5 10a7 7 0 0 1 14 0v5l2 3H3l2-3zm4 11a4 4 0 0 0 6 0"/></>,
+  file:<><path d="M5 2h9l5 5v15H5zM14 2v6h5M8 12h8m-8 4h6"/></>,
+  clipboard:<><rect x="4" y="4" width="16" height="18" rx="3"/><rect x="8" y="2" width="8" height="5" rx="2"/><path d="M8 12h8m-8 4h5"/></>,
+  drop:<path d="M12 2S4 11 4 15a8 8 0 0 0 16 0c0-4-8-13-8-13z"/>,
+  scale:<><rect x="3" y="4" width="18" height="17" rx="4"/><path d="M7 10c2-5 8-5 10 0l-4 3H11zm5 2 2-4"/></>,
+  shield:<><path d="m12 2 9 4v6c0 5-5 9-9 11-4-2-9-6-9-11V6z"/><path d="m7 12 4 4 6-7"/></>,
+  sun:<><circle cx="12" cy="12" r="4.5"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></>,
+  moon:<path d="M20 16A9 9 0 0 1 8 4a9 9 0 1 0 12 12z"/>,
+  coffee:<><path d="M3 7h13v8a6.5 6.5 0 0 1-13 0zm13 1h3a3.5 3.5 0 0 1 0 7h-3M2 22h18"/></>,
+  info:<><circle cx="12" cy="12" r="9"/><path d="M12 11v6m0-10v.5"/></>,
+  print:<><path d="M6 8V2h12v6M6 17H3V8h18v9h-3"/><path d="M6 14h12v8H6z"/></>,
+  back:<path d="M20 12H4m7-7-7 7 7 7"/>,save:<><path d="M3 3h15l3 3v15H3zM7 3v7h9V3m-9 18v-7h10v7"/></>,
+  note:<><path d="M4 4h16v12l-5 5H4zM14 21v-7h6M8 8h8m-8 4h5"/></>,
+  spark:<><path d="m13 2 2.2 6.8L22 11l-6.8 2.2L13 20l-2.2-6.8L4 11l6.8-2.2zM4 2v4M2 4h4"/></>,
+  book:<><path d="M3 3h16v18H5a2 2 0 0 1 0-4h14M7 3v14m3-9h6"/></>,
+  sync:<><path d="M3 11a9 9 0 0 1 16-5l2 3m0-6v6h-6M21 13a9 9 0 0 1-16 5l-2-3m0 6v-6h6"/></>,
+  monitor:<><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 22h8m-4-5v5"/></>,
+  smile:<><circle cx="12" cy="12" r="9"/><path d="M8 14q4 5 8 0M8 9h.1m7.9 0h.1"/></>,
+  lock:<><rect x="5" y="10" width="14" height="11" rx="2.5"/><path d="M8 10V7a4 4 0 018 0v3m-4 5v2"/></>,
+  mail:<><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="m3 6 9 7 9-7"/></>,
+  link:<><path d="m10 8 2.5-2.5a4.25 4.25 0 016 6L16 14m-2 2-2.5 2.5a4.25 4.25 0 01-6-6L8 10m.5 5.5 7-7"/></>,
+  help:<><circle cx="12" cy="12" r="9"/><path d="M9 9a3 3 0 016 0c0 2-3 2-3 5m0 3h.01"/></>,
+  grid:<><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></>,
+  menu:<path d="M3 5h18M3 12h18M3 19h18"/>,
+  key:<><circle cx="8" cy="9" r="5"/><path d="m12 12 9 9m-7-7 3-3m-1 5 3-3"/></>,
+  login:<><path d="M13 3h6a1 1 0 011 1v16a1 1 0 01-1 1h-6M3 12h12m-4-4 4 4-4 4"/></>,
+  external:<><path d="M8 4H3v17h17v-6M13 3h8v8m0-8L10 14"/></>
+}
+export function Icon({name,size=20,className='',style}:{name:string;size?:number;className?:string;style?:CSSProperties}) {
+  return <svg className={className} style={style} width={size} height={size} viewBox="0 0 24 24" fill="none"
+    stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">{paths[name]||paths.heart}</svg>
+}
+export default Icon

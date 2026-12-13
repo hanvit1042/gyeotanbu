@@ -1,0 +1,42 @@
+/* Shared by the prescription dialog and the current-prescriptions cards. */
+.tr-rx-mode,.tr-product-lookup,.tr-rx-evidence{--tr-accent:#694aa8;--tr-muted:#686473;--tr-edge:#e9e5ef;--tr-wash:#f3eefb;overflow-wrap:anywhere}
+.tr-rx-mode{margin:14px 0 0;display:grid;gap:7px}
+.tr-rx-mode .tr-segmented{width:100%;box-sizing:border-box}
+.tr-rx-mode .tr-segmented button{flex:1;min-height:36px}
+.tr-rx-mode p{color:var(--tr-muted);font-size:12px;line-height:1.55}
+.tr-product-lookup{margin-top:16px;padding:13px;border:1px solid #e6dcef;border-radius:12px;background:#faf7ff}
+.tr-product-heading{display:flex;align-items:flex-start;gap:8px;margin-bottom:10px}
+.tr-product-heading .tr-icon{width:32px;height:32px}
+.tr-product-heading h3{font-size:15px;line-height:1.4}
+.tr-product-heading p,.tr-product-note,.tr-product-selection,.tr-product-results>li{font-size:12px;line-height:1.55;color:#62566e}
+.tr-product-note{margin-top:7px}
+.tr-product-search{display:flex;align-items:end;gap:7px;flex-wrap:wrap}
+.tr-product-search label{flex:1 1 140px;margin:0}
+.tr-product-search .tr-quiet{min-height:44px}
+.tr-product-status{margin-top:6px;color:#635070;font-size:12px;line-height:1.55}
+.tr-product-status:empty{display:none}
+.tr-product-status small{display:block;font-size:inherit}
+.tr-product-results{list-style:none;display:grid;gap:7px;padding:0;margin:9px 0}
+.tr-product-results>li,.tr-product-selection{background:#fff;border:1px solid #e8e1ef;border-radius:9px;padding:9px;min-width:0}
+.tr-product-selection{margin-top:8px}
+.tr-product-selection h4{font-size:14px;color:var(--color-text)}
+.tr-product-results .tr-quiet,.tr-product-selection>.tr-quiet{margin-top:8px;white-space:normal;text-align:left}
+.tr-product-results [aria-pressed=true]{border-color:#a88dcf;background:#f4edfc;color:#593783}
+.tr-product-identity,.tr-product-evidence dl{margin:6px 0;display:grid;gap:3px}
+.tr-product-identity>div{display:grid;grid-template-columns:3.4rem minmax(0,1fr);gap:4px 8px;font-size:12px;line-height:1.5}
+.tr-product-identity dt,.tr-product-evidence dt{color:#645578;font-weight:680}
+.tr-product-identity dd,.tr-product-evidence dd{margin:0;color:var(--color-text);overflow-wrap:anywhere}
+.tr-product-state{display:inline-flex;align-items:center;gap:5px;font-weight:680;font-size:11px;line-height:1.4;border-radius:20px;padding:4px 8px;color:#345d4d;background:#eaf5ee}
+.tr-product-state.is-unmatched{color:#7a5720;background:#fbf0d9}
+.tr-rx-evidence{margin-top:9px}
+.tr-product-details{margin-top:5px;color:var(--tr-accent);font-size:12px}
+.tr-product-details summary{padding-block:6px;cursor:pointer;list-style-position:inside;font-weight:670}
+.tr-product-evidence{font-size:12px;line-height:1.55}
+.tr-product-evidence dl{gap:7px}
+.tr-product-evidence dd ul,.tr-page .tr-product-evidence dd ul{list-style:disc;padding-inline-start:1.25em;margin:2px 0}
+.tr-product-evidence dd li,.tr-rx-list .tr-product-evidence dd li{border:0;padding:0;margin-bottom:3px}
+.tr-product-evidence a{color:var(--tr-accent);text-underline-offset:2px}
+.tr-product-evidence a svg{vertical-align:middle}
+.tr-product-rule{display:block;font-size:11px;color:#686075;margin-top:3px}
+.tr-product-lookup :focus-visible,.tr-rx-evidence :focus-visible,.tr-rx-mode :focus-visible{outline:2px solid #7453a7;outline-offset:2px}
+.tr-form .tr-change-date{padding:0 2px}

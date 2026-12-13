@@ -1,0 +1,32 @@
+.hospital-import-link{display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:6px 8px;color:#62428d;text-align:left;font-size:13px;font-weight:720}
+.hospital-import-link:hover{text-decoration:underline;text-underline-offset:4px}
+.hospital-visit-actions{display:flex;align-items:flex-end;flex-direction:column;gap:2px}
+.app-modal:has(.hospital-document){width:min(720px,calc(100vw - 24px))}
+.hospital-document{color:#3f384b}
+.hospital-document .dialog-desc{margin-bottom:13px}
+.hospital-document textarea{min-height:130px;font-size:16px}
+.hospital-private-note,.hospital-document-alert{display:flex;align-items:flex-start;gap:8px;padding:11px 12px;border-radius:10px;font-size:13px;line-height:1.55;word-break:keep-all}
+.hospital-private-note{margin:10px 0;background:#f1f6f3;color:#375745}
+.hospital-document-alert{margin:12px 0;background:#fbf3e8;color:#785228}
+.hospital-private-note svg,.hospital-document-alert svg{flex:none;margin-top:2px}
+.hospital-doc-samplebar{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:4px}
+.hospital-doc-samplebar .hospital-import-link{padding-inline:0}
+.hospital-doc-example{display:inline-flex;align-items:center;gap:5px;border-radius:16px;background:#f9efe0;color:#795223;padding:4px 9px;font-size:12px;font-weight:720}
+.hospital-document .hospital-doc-choices{margin:14px 0;padding:12px;border:1px solid #e7def1;border-radius:11px;max-height:240px;overflow:auto}
+.hospital-doc-choices legend{padding:0 4px;color:#533d73;font-size:13px;font-weight:750}
+.hospital-document .hospital-doc-option{display:flex;flex-direction:row;align-items:flex-start;gap:9px;margin:3px 0;padding:7px 3px;cursor:pointer}
+.hospital-doc-option span{display:grid;gap:4px;min-width:0}
+.hospital-doc-option small{color:#625c6b;font-size:12px;font-weight:450;white-space:pre-wrap;overflow-wrap:anywhere}
+.hospital-document input[type=radio]{width:18px;height:18px;padding:0;margin:2px 0 0;flex:none;accent-color:#7252b3}
+.hospital-doc-review{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:14px;margin-top:14px;align-items:start}
+.hospital-doc-excerpt{min-width:0;padding:13px;border-radius:12px;border:1px solid #e7dff0;background:#f8f5fc}
+.hospital-doc-excerpt h3,.hospital-doc-review h3{font-size:14px;color:#503c69;margin:0}
+.hospital-doc-excerpt pre{background:#fff;border:1px solid #ebe5f1;border-radius:8px;margin:8px 0 0;padding:9px;max-height:220px;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;font-size:13px;line-height:1.6}
+.hospital-doc-excerpt p{font-size:12px;color:#655c72;line-height:1.5;margin-top:8px}
+.hospital-document .hospital-doc-field{margin-top:9px}
+.hospital-doc-field :is(input,select){min-width:0;min-height:44px;padding:7px;font-size:16px}
+.hospital-doc-field small{font-size:12px;color:#7a502b}
+.hospital-document .tr-confirm{margin-top:15px}
+.hospital-document .hospital-doc-step-actions{display:flex;align-items:center;justify-content:flex-end;gap:8px;flex-wrap:wrap;margin-top:17px}
+.hospital-document .hospital-doc-step-actions button{min-height:44px}
+@media(max-width:620px){.hospital-visit-actions{align-items:stretch}.hospital-visit-actions .hospital-import-link{justify-content:center}.hospital-doc-review{grid-template-columns:1fr;gap:10px}.hospital-doc-excerpt pre{max-height:125px}.app-modal:has(.hospital-document) .modal-inner{padding:17px}}
